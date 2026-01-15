@@ -1,0 +1,18 @@
+=== Purchase Analysis Report ===
+
+Valid purchases: 28
+Invalid / skipped lines: 4
+Total spent: 163.79
+
+Spent by category:
+  entertainment: 28.20
+  food: 48.40
+  health: 11.50
+  home: 29.30
+  other: 12.99
+  transport: 33.40
+
+Top 3 most expensive purchases:
+  1. Cinema ticket (entertainment) - 19.00
+  2. Taxi ride (transport) - 15.40
+  3. Metro card (transport) - 12.00
